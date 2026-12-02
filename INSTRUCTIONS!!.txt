@@ -1,0 +1,39 @@
+HOT POTATO - 2 player game (Java Swing)
+
+HOW TO RUN  (needs JDK 8 or newer)
+  1. Open a terminal / command prompt inside this folder
+  2. javac -encoding UTF-8 *.java
+  3. java HotPotato
+  In NetBeans / Eclipse / IntelliJ: create a Java project, copy the .java
+  files into src, and run HotPotato.java
+
+CONTROLS
+              Player 1 (right side)     Player 2 (left side)
+  Move        Left / Right arrows       A / D
+  Jump        Up arrow                  W
+  Duck        Down arrow                S
+  Pass        Numpad 1 (or top-row 1)   F
+  Esc = back to main menu
+
+RULES
+  - A random picker chooses who gets the potato first.
+  - The holder has 7 seconds. If it explodes, the holder loses 1 life.
+  - Passing = throwing it in the direction you are facing.
+  - Catch it in the air: countdown resets to 7.
+  - Missed: countdown keeps running. The other player can still pick it up,
+    but the countdown does not reset.
+  - Explodes while nobody holds it: both players lose 1 life (draw round).
+    If both lose their last life together, the match is a draw.
+  - After dying you respawn with 3 seconds of immunity. The potato goes to
+    the survivor, who cannot throw it at you until your immunity ends.
+  - After a draw round the random picker runs again.
+  - Hide behind bushes, jump on crates, duck under the low plank.
+
+FILES
+  HotPotato.java   main window, name input
+  TitlePanel.java  title screen
+  GamePanel.java   game rules, controls, map
+  Player.java      movement, lives, immunity
+  Potato.java      countdown and throwing
+  PixelArt.java    drawings and buttons
+  PixelFont.java   pixel letters
